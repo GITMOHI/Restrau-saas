@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-paper: #faf8f5;
+  --color-ink: #1a1814;
+  --color-muted: #5c574e;
+  --color-accent: #9a7b2d;
+  --color-surface: #f0ebe3;
+  --color-border: rgba(26, 24, 20, 0.08);
+}
+
+.dark {
+  --color-paper: #0f0e0c;
+  --color-ink: #f2efe8;
+  --color-muted: #a39e92;
+  --color-accent: #d4b96a;
+  --color-surface: #1a1814;
+  --color-border: rgba(242, 239, 232, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply font-sans antialiased text-ink bg-paper;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 28%, transparent);
+  color: var(--color-ink);
+}
+
+.dark ::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  color: var(--color-ink);
+}
