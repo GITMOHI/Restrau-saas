@@ -1,9 +1,11 @@
+import { site } from '../config/site'
+
 export function Footer() {
   return (
     <footer className="border-t border-[var(--color-border)] bg-surface/50 py-16 dark:bg-surface/20">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-5 md:flex-row md:items-start md:justify-between md:px-8">
         <div>
-          <p className="font-serif text-2xl font-semibold text-ink">Restrau</p>
+          <p className="font-serif text-2xl font-semibold text-ink">{site.name}</p>
           <p className="mt-3 max-w-xs font-sans text-sm font-light leading-relaxed text-muted">
             18 Meridian Lane, Hudson Yards
             <br />
@@ -37,7 +39,7 @@ export function Footer() {
         </div>
       </div>
       <p className="mx-auto mt-14 max-w-6xl px-5 text-center font-sans text-xs text-muted md:px-8">
-        © {new Date().getFullYear()} Restrau. Crafted for demonstration.
+        © {new Date().getFullYear()} {site.name}. Crafted for demonstration.
       </p>
     </footer>
   )

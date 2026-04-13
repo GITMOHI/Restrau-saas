@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { site } from '../config/site'
 import { images } from '../data/images'
 import { useReducedMotion } from '../hooks/useReducedMotion'
 
@@ -57,20 +58,19 @@ export function Hero() {
             variants={item}
             className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.4em] text-accent"
           >
-            Award-caliber cuisine
+            {site.heroKicker}
           </motion.p>
           <motion.h1
             variants={item}
             className="font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl md:text-7xl lg:text-8xl xl:text-[5.5rem]"
           >
-            Restrau
+            {site.name}
           </motion.h1>
           <motion.p
             variants={item}
             className="mx-auto mt-5 max-w-xl font-sans text-base font-light leading-relaxed text-muted sm:mt-6 sm:text-lg md:max-w-2xl md:text-xl lg:text-2xl lg:leading-relaxed"
           >
-            Contemporary tasting menus in an intimate setting — precision, restraint, and warmth in
-            every course.
+          {site.heroTagline}
           </motion.p>
           <motion.div
             variants={item}

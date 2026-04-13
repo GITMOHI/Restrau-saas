@@ -1,3 +1,4 @@
+import { site } from '../config/site'
 import { useTheme } from '../hooks/useTheme'
 
 const links = [
@@ -40,7 +41,7 @@ export function Header() {
             href="#hero"
             className="relative z-10 font-serif text-xl font-semibold tracking-tight text-ink transition-opacity duration-300 hover:opacity-80 md:text-2xl"
           >
-            Restrau
+            {site.name}
           </a>
 
           <nav

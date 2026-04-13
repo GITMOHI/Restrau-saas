@@ -1,6 +1,7 @@
 import { useCallback, useSyncExternalStore } from 'react'
+import { site } from '../config/site'
 
-const STORAGE_KEY = 'restrau-theme'
+const STORAGE_KEY = site.themeStorageKey
 
 function getSnapshot() {
   if (typeof document === 'undefined') return false
